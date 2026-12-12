@@ -6,7 +6,7 @@ export async function onRequestPost({ request, env }) {
   const { system, messages } = body;
   if (!Array.isArray(messages)) return json({ text: "طلب غير صحيح" }, 400);
 
-  const MODEL = "gemini-2.5-flash";
+  const MODEL = "gemini-3.5-flash-lite
   try {
     const r = await fetch(
       "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent",
